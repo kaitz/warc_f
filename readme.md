@@ -1,6 +1,8 @@
 Program for manipulating WARC [(Web ARChive)](https://en.wikipedia.org/wiki/WARC_(file_format)) files.
 The tool offers content dumping.
 
+This is intended to be used with: https://github.com/kaitz/zpaqf/releases/tag/7.15.11fdev
+
 Expected header for WARC file is: WARC/1.0 or WARC/1.1
 
 # Usage
